@@ -10,9 +10,22 @@
 		B2F55A412FE30416004B35DF /* SkinHue.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SkinHue.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		B2F55A8C2FE69C13004B35DF /* Exceptions for "SkinHue" folder in "SkinHue" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = B2F55A402FE30416004B35DF /* SkinHue */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		B2F55A432FE30416004B35DF /* SkinHue */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B2F55A8C2FE69C13004B35DF /* Exceptions for "SkinHue" folder in "SkinHue" target */,
+			);
 			path = SkinHue;
 			sourceTree = "<group>";
 		};
@@ -256,6 +269,8 @@
 				DEVELOPMENT_TEAM = 38L62PN5D7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SkinHue/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "SkinHue requires camera access to capture photos for your daily skin progress.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -288,6 +303,8 @@
 				DEVELOPMENT_TEAM = 38L62PN5D7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SkinHue/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "SkinHue requires camera access to capture photos for your daily skin progress.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
